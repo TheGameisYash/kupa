@@ -1,0 +1,14 @@
+{
+  "name": "Kupa Fruit Mandi",
+  "short_name": "Kupa Mandi",
+  "description": "Fruit Wholesale Management System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["business", "finance"]
+}
